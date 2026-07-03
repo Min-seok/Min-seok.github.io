@@ -1,19 +1,633 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width,initial-scale=1"/>
-    <title>One-page Company Website</title>
-    <meta name="description" content="Responsive one-page site showcasing HACCP consulting services with dynamic UI sections for strategy, marketing, and sustainable growth insights."/>
-    <meta name="robots" content="noindex, nofollow"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>위브컴퍼니 - HACCP 인증 컨설팅 전문기업</title>
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>body,html{height:100%;margin:0}#root{height:100%}</style>
+    <!-- ★ 위브컴퍼니 로고 파비콘 등록 코드 추가 -->
+    <link rel="icon" type="image/jpeg" href="https://weave-950862181297-ap-northeast-2-an.s3.ap-northeast-2.amazonaws.com/weave-logo.jpg">
+    <!-- 모바일 환경(iOS/Android) 홈 화면 추가용 파비콘 (선택사항) -->
+    <link rel="apple-touch-icon" href="https://weave-950862181297-ap-northeast-2-an.s3.ap-northeast-2.amazonaws.com/weave-logo.jpg">
 
-    <script defer="defer" src="main.js"></script>
-    <link href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="root"></div>
+
+    <header id="header">
+        <div class="header-container">
+            <div class="logo-area">
+                <!-- 미니멀한 심볼 아이콘 -->
+                <a href="" class="logo-link">
+                    <!-- 요청하신 위브컴퍼니 공식 로고 이미지 적용 -->
+                    <img src="https://weave-950862181297-ap-northeast-2-an.s3.ap-northeast-2.amazonaws.com/weave-logo.jpg" alt="위브컴퍼니 로고" class="logo-img">
+                    <span class="logo-text">위브컴퍼니</span>
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <a href="#intro" class="nav-item" id="nav-intro">회사소개</a>
+                <a href="#services" class="nav-item">서비스</a>
+                <a href="#haccp-info" class="nav-item">HACCP 인증</a>
+                <a href="#process" class="nav-item">진행 절차</a>
+                <a href="#contact" class="nav-item cta-btn">상담 문의</a>
+            </nav>
+            <!-- <div class="theme-toggle-wrapper">
+                <button id="theme-toggle-btn" class="theme-btn" aria-label="화면 모드 변경">
+                    <span class="theme-icon">☀️</span>
+                    <span class="theme-text">화이트 모드</span>
+                </button>
+            </div> -->
+        </div>
+    </header>
+
+    <!-- 프리미엄 메인 비주얼 섹션 -->
+    <section id="hero">
+        <div class="hero-content">
+            <span class="hero-tag">&bull; HACCP 인증 컨설팅 전문기업</span>
+            <h1 class="hero-title">식품 안전의 기준,<br><span>위브컴퍼니</span>가<br>함께합니다</h1>
+            <p class="hero-desc">데이터 기반 전략 컨설팅부터 HACCP 인증 취득까지<br>귀사의 성장을 위한 최적의 솔루션을 제공합니다</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">무료 상담 신청</a>
+                <a href="#services" class="btn btn-secondary">서비스 알아보기</a>
+            </div>
+        </div>
+        
+        <!-- 하단 마우스 스크롤 인디케이터 -->
+        <div class="scroll-indicator">
+            <div class="mouse-icon">
+                <div class="wheel"></div>
+            </div>
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- 1. 회사소개 Section -->
+    <section id="intro" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">COMPANY INFO</span>
+                <h2>회사소개</h2>
+                <div class="accent-line"></div>
+            </div>
+
+            <div class="about-header">
+                <span class="about-subtitle">ABOUT WEAVE</span>
+                <h2>위브컴퍼니를 소개합니다</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="ceo-message-area">
+                    <div class="ceo-badge">CEO Message</div>
+                    <h3>"안전한 먹거리의 시작, <br>위브컴퍼니가 함께 엮어갑니다."</h3>
+                    
+                    <div class="ceo-p-group">
+                        <p>안녕하십니까, 위브컴퍼니 대표입니다.</p>
+                        <p>오늘날 식품 안전은 단순한 의무를 넘어 기업의 생존과 직결된 핵심 가치이자, 소비자와의 가장 중요한 약속입니다. HACCP 인증은 그 약속의 첫걸음입니다.</p>
+                        <p>위브컴퍼니는 복잡하고 까다로운 HACCP 인증 과정을 고객사의 눈높이에 맞춰 가장 직관적이고 체계적인 전략적 컨설팅으로 풀어내고 있습니다. 단순한 인증 취득에 머무르지 않고, 지속 가능한 위생 관리 체계와 디지털 마케팅 솔루션을 융합하여 고객사의 비즈니스가 안정적으로 성장할 수 있도록 든든한 파트너가 될 것을 약속드립니다.</p>
+                    </div>
+                    
+                    <div class="ceo-signature">
+                        <span class="company-name">위브컴퍼니</span>
+                        <span class="ceo-name">대표이사 및 임직원 일동</span>
+                    </div>
+                </div>
+
+                <div class="about-visual-area">
+                    <div class="about-image-card">
+                        <div class="overlay-glow"></div>
+                        <div class="card-inner-txt">
+                            <h4>HACCP <br>Specialist Group</h4>
+                            <p>식품위생 설계부터 유통망 연계까지 원스톱 솔루션</p>
+                        </div>
+                    </div>
+
+                    <div class="about-stats-grid">
+                        <div class="stat-box">
+                            <span class="stat-num">99.8%</span>
+                            <span class="stat-lbl">인증 통과율</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num">350+</span>
+                            <span class="stat-lbl">컨설팅 누적 기업</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num">1:1</span>
+                            <span class="stat-lbl">밀착 사후 관리</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="intro-grid">
+                <div class="intro-card">
+                    <h3>전략 컨설팅</h3>
+                    <p>HACCP 인증 취득 후 인증 가치를 극대화하는 브랜드 마케팅을 지원합니다. 소비자 신뢰를 높이고 시장 경쟁력을 강화하는 통합 마케팅 솔루션을 제공합니다.</p>
+                </div>
+                <div class="intro-card">
+                    <h3>지속 가능한 성장</h3>
+                    <p>인증 취득에서 끝나지 않습니다. 위브컴퍼니는 인증 유지·갱신부터 내부 역량 강화까지, 귀사의 장기적 성장을 함께 설계하는 진정한 파트너입니다.</p>
+                </div>
+            </div>
+
+            <!-- Stats Dashboard Layout -->
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">인증 취득 성공률</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">전문 컨설팅 경험</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">250+</span>
+                    <span class="stat-label">파트너 기업</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. 서비스 Section -->
+    <section id="services" class="section services-tab-section">
+        <div class="container">
+            <!-- 상단 타이틀 헤더 -->
+            <div class="services-header">
+                <span class="services-tag">OUR SERVICES</span>
+                <h2 class="services-main-title">비즈니스 성장을 위한<br>전문 컨설팅 서비스</h2>
+                <p class="services-subtitle">전략 수립부터 실행까지, 위브컴퍼니의 전문가들이 함께합니다</p>
+            </div>
+
+            <!-- 3단 탭 내비게이션 바 -->
+            <div class="services-tab-navbar">
+                <button class="tab-btn active" onclick="openServiceTab(event, 'tab-strategy')">
+                    <svg class="tab-svg-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                    </svg>
+                    전략 컨설팅
+                </button>
+                <button class="tab-btn" onclick="openServiceTab(event, 'tab-marketing')">
+                    <svg class="tab-svg-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    마케팅 솔루션
+                </button>
+                <button class="tab-btn" onclick="openServiceTab(event, 'tab-growth')">
+                    <svg class="tab-svg-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    지속 가능한 성장
+                </button>
+            </div>
+
+            <!-- ==================== TAB 1: 전략 컨설팅 ==================== -->
+            <div id="tab-strategy" class="services-tab-content active">
+                <div class="service-flex-layout">
+                    <!-- 좌측 그래픽 박스 (막대 그래프) -->
+                    <div class="service-graphic-side">
+                        <div class="graphic-card bar-chart-bg">
+                            <span class="graphic-watermark-title">STRATEGY ANALYSIS</span>
+                            
+                            <!-- 대시보드 느낌을 내는 가로 배경 가이드라인 -->
+                            <div class="chart-grid-lines">
+                                <div class="grid-line"></div>
+                                <div class="grid-line"></div>
+                                <div class="grid-line"></div>
+                            </div>
+
+                            <!-- image_06000f.png 스펙의 두껍고 세련된 7개 막대 그래프 -->
+                            <div class="bar-chart-container premium-bars">
+                                <div class="chart-bar" style="height: 42%;">
+                                    <div class="bar-cap"></div>
+                                    <span>1Q</span>
+                                </div>
+                                <div class="chart-bar" style="height: 62%;">
+                                    <div class="bar-cap"></div>
+                                    <span>2Q</span>
+                                </div>
+                                <div class="chart-bar" style="height: 48%;">
+                                    <div class="bar-cap"></div>
+                                    <span>3Q</span>
+                                </div>
+                                <div class="chart-bar" style="height: 78%;">
+                                    <div class="bar-cap"></div>
+                                    <span>4Q</span>
+                                </div>
+                                <div class="chart-bar" style="height: 68%;">
+                                    <div class="bar-cap"></div>
+                                    <span>1Q</span>
+                                </div>
+                                <div class="chart-bar" style="height: 92%;">
+                                    <div class="bar-cap"></div>
+                                    <span>2Q</span>
+                                </div>
+                                <div class="chart-bar" style="height: 84%;">
+                                    <div class="bar-cap"></div>
+                                    <span>3Q</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 우측 설명 콘텐츠 -->
+                    <div class="service-text-side">
+                        <span class="content-mini-badge">STRATEGY CONSULTING</span>
+                        <h3 class="content-title">전략 컨설팅</h3>
+                        <h4 class="content-highlight">데이터 기반의 맞춤형 전략 제시</h4>
+                        <p class="content-desc">
+                            귀사의 현황을 면밀히 분석하고, 시장 데이터와 산업 트렌드를 기반으로 최적화된 전략을 수립합니다. 단순한 가이드라인이 아닌, 실행 가능한 맞춤형 로드맵을 제공합니다.
+                        </p>
+                        <div class="content-list">
+                            <div class="list-card-item">
+                                <div class="list-icon-box">
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#00b4a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                </div>
+                                <div class="list-txt">
+                                    <h5>현장 실사 및 GAP 분석</h5>
+                                    <p>HACCP 기준 대비 현재 수준 진단 및 개선 방향 도출</p>
+                                </div>
+                            </div>
+                            <div class="list-card-item">
+                                <div class="list-icon-box">
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#00b4a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                                </div>
+                                <div class="list-txt">
+                                    <h5>데이터 기반 위해요소 분석</h5>
+                                    <p>생물학적·화학적·물리적 위해요소 체계적 분석 및 CCP 설정</p>
+                                </div>
+                            </div>
+                            <div class="list-card-item">
+                                <div class="list-icon-box">
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#00b4a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line></svg>
+                                </div>
+                                <div class="list-txt">
+                                    <h5>맞춤형 HACCP 계획 수립</h5>
+                                    <p>업종, 규모에 최적화된 실행 가능한 관리 계획서 작성</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== TAB 2: 마케팅 솔루션 ==================== -->
+            <div id="tab-marketing" class="services-tab-content">
+                <div class="service-flex-layout">
+                    <!-- 좌측 그래픽 박스 (레이더 망동) -->
+                    <div class="service-graphic-side">
+                        <div class="graphic-card radar-chart-bg">
+                            
+                            <!-- 가장 바깥쪽 4번째 라인 + 공전하는 점 1 -->
+                            <div class="radar-circle size-4">
+                                <div class="orbit-container orbit-anim-slow">
+                                    <div class="radar-blip"></div>
+                                </div>
+                            </div>
+
+                            <!-- 3번째 라인 (BRAND) + 공전하는 점 2 -->
+                            <div class="radar-circle size-3">
+                                <span class="radar-label">BRAND</span>
+                                <div class="orbit-container orbit-anim-normal">
+                                    <div class="radar-blip"></div>
+                                </div>
+                            </div>
+
+                            <!-- 2번째 라인 (REACH) + 공전하는 점 3 -->
+                            <div class="radar-circle size-2">
+                                <span class="radar-label">REACH</span>
+                                <div class="orbit-container orbit-anim-reverse">
+                                    <div class="radar-blip"></div>
+                                </div>
+                            </div>
+
+                            <!-- 1번째 안쪽 라인 (ENGAGE) + 공전하는 점 4 -->
+                            <div class="radar-circle size-1">
+                                <span class="radar-label">ENGAGE</span>
+                                <div class="orbit-container orbit-anim-fast">
+                                    <div class="radar-blip"></div>
+                                </div>
+                            </div>
+
+                            <!-- 중심 코어 (정중앙 미니 차트 아이콘 영역) -->
+                            <div class="radar-core">
+                                <div class="core-icon-bars">
+                                    <div class="c-bar"></div>
+                                    <div class="c-bar"></div>
+                                    <div class="c-bar"></div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- 우측 설명 콘텐츠 -->
+                    <div class="service-text-side">
+                        <span class="content-mini-badge">MARKETING SOLUTION</span>
+                        <h3 class="content-title">마케팅 솔루션</h3>
+                        <h4 class="content-highlight">브랜드 가치를 높이는 마케팅 실행</h4>
+                        <p class="content-desc">
+                            HACCP 인증 취득 후 인증 가치를 극대화하는 브랜드 마케팅을 지원합니다. 소비자 신뢰를 높이고 시장 경쟁력을 강화하는 통합 마케팅 솔루션을 제공합니다.
+                        </p>
+                        <div class="content-list">
+                            <div class="list-card-item">
+                                <div class="list-icon-box">
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#00b4a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                                </div>
+                                <div class="list-txt">
+                                    <h5>인증 마크 브랜딩 전략</h5>
+                                    <p>HACCP 인증을 활용한 제품·브랜드 신뢰도 구축 전략</p>
+                                </div>
+                            </div>
+                            <div class="list-card-item">
+                                <div class="list-icon-box">
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#00b4a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                                </div>
+                                <div class="list-txt">
+                                    <h5>디지털 마케팅 실행</h5>
+                                    <p>SNS·블로그·콘텐츠 마케팅을 통한 인증 기업 홍보 지원</p>
+                                </div>
+                            </div>
+                            <div class="list-card-item">
+                                <div class="list-icon-box">
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#00b4a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"></line><line x1="18" y1="20" x2="18" y2="4"></line><line x1="6" y1="20" x2="6" y2="16"></line></svg>
+                                </div>
+                                <div class="list-txt">
+                                    <h5>B2B 판로 개척 지원</h5>
+                                    <p>대형 유통망, 급식, 외식업 연계로 유통 시너지 및 거래처 확보</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== TAB 3: 지속 가능한 성장 ==================== -->
+            <div id="tab-growth" class="services-tab-content">
+                <div class="service-flex-layout">
+                    <!-- 좌측 그래픽 박스 (우상향 성장 곡선) -->
+                    <div class="service-graphic-side">
+                        <div class="graphic-card growth-chart-bg">
+                            <span class="graphic-watermark-title">SUSTAINABLE GROWTH</span>
+                            
+                            <svg class="growth-svg premium-style" viewBox="0 0 400 260">
+                                <!-- 고급감을 더해주는 배경 가이드 라인 (그리드) -->
+                                <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+                                    <line x1="0" y1="65" x2="400" y2="65"></line>
+                                    <line x1="0" y1="130" x2="400" y2="130"></line>
+                                    <line x1="0" y1="195" x2="400" y2="195"></line>
+                                </g>
+                                
+                                <!-- 그라데이션 마스크 정의 -->
+                                <defs>
+                                    <linearGradient id="chart-glow" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#00ccb4" stop-opacity="0.25"></stop>
+                                        <stop offset="100%" stop-color="#00ccb4" stop-opacity="0.0"></stop>
+                                    </linearGradient>
+                                </defs>
+                                
+                                <!-- 선 아래를 채우는 고급스러운 그라데이션 영역 -->
+                                <path class="growth-area" d="M 30 230 Q 120 180, 200 120 T 370 30 L 370 230 Z" fill="url(#chart-glow)"></path>
+                                
+                                <!-- 메인 성장 곡선 -->
+                                <path class="growth-path" d="M 30 230 Q 120 180, 200 120 T 370 30" fill="none" stroke="#00ccb4" stroke-width="3.5"></path>
+                                
+                                <!-- 포인트 조명 메인 볼륨 -->
+                                <circle cx="30" cy="230" r="5" fill="#00eccf"></circle>
+                                <circle cx="120" cy="184" r="5" fill="#00eccf"></circle>
+                                <circle cx="200" cy="120" r="5" fill="#00eccf"></circle>
+                                <circle cx="285" cy="73" r="5" fill="#00eccf"></circle>
+                                <circle cx="370" cy="30" r="5" fill="#00eccf"></circle>
+                            </svg>
+                            
+                            <div class="growth-labels">
+                                <span>도입</span>
+                                <span>3개월</span>
+                                <span>6개월</span>
+                                <span>1년</span>
+                                <span>2년+</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 우측 설명 콘텐츠 -->
+                    <div class="service-text-side">
+                        <span class="content-mini-badge">SUSTAINABLE GROWTH</span>
+                        <h3 class="content-title">지속 가능한 성장</h3>
+                        <h4 class="content-highlight">함께 고민하고 함께 성장하는 파트너</h4>
+                        <p class="content-desc">
+                            인증 취득에서 끝나지 않습니다. 위브컴퍼니는 인증 유지·갱신부터 내부 역량 강화까지, 귀사의 장기적 성장을 함께 설계하는 진정한 파트너입니다.
+                        </p>
+                        <div class="content-list">
+                            <div class="list-card-item">
+                                <div class="list-icon-box">
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#00b4a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                                </div>
+                                <div class="list-txt">
+                                    <h5>전담 컨설턴트 배정</h5>
+                                    <p>인증 취득 이후에도 지속적인 1:1 관리 지원</p>
+                                </div>
+                            </div>
+                            <div class="list-card-item">
+                                <div class="list-icon-box">
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#00b4a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                                </div>
+                                <div class="list-txt">
+                                    <h5>직원 교육 및 역량 강화</h5>
+                                    <p>HACCP 담당자 및 전 직원 대상 맞춤형 위생 교육 프로그램</p>
+                                </div>
+                            </div>
+                            <div class="list-card-item">
+                                <div class="list-icon-box">
+                                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#00b4a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                                </div>
+                                <div class="list-txt">
+                                    <h5>정기 모니터링 & 갱신 지원</h5>
+                                    <p>연간 사후관리 점검 및 재인증 사이클 철저 대비</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 3. HACCP 인증 Section -->
+    <section id="haccp-info" class="section haccp-section">
+    <!-- 배경 거대 워터마크 텍스트 -->
+        <div class="haccp-watermark">HACCP</div>
+        
+        <div class="container haccp-container">
+            <!-- 왼쪽 콘텐츠 블록 -->
+            <div class="haccp-left-content">
+                <span class="haccp-sub-tag">HACCP란?</span>
+                <h2 class="haccp-main-title">식품 안전을 위한<br>국제 공인 인증 시스템</h2>
+                <p class="haccp-explanation">
+                    HACCP(Hazard Analysis and Critical Control Points)는 식품의 원재료 생산부터 최종 소비자가 섭취하기 전까지 각 단계에서 발생할 우려가 있는 위해요소를 분석하고, 이를 중점적으로 관리하는 예방적 식품 안전 관리 체계입니다. 정부 의무화로 식품 제조·가공업체의 경우 HACCP 인증은 선택이 아닌 필수입니다.
+                </p>
+            </div>
+
+            <!-- 오른쪽 2x2 프로세스 카드 그리드 -->
+            <div class="haccp-right-grid">
+                <div class="haccp-ui-card">
+                    <span class="card-step">STEP 01</span>
+                    <h4 class="card-title">위해요소 분석 (HA)</h4>
+                    <p class="card-desc">생물학적·화학적·물리적 위해요소를 체계적으로 분석합니다</p>
+                </div>
+                
+                <div class="haccp-ui-card">
+                    <span class="card-step">STEP 02</span>
+                    <h4 class="card-title">중요 관리점 설정 (CCP)</h4>
+                    <p class="card-desc">위해요소를 예방·제거할 수 있는 핵심 관리 단계를 설정합니다</p>
+                </div>
+                
+                <div class="haccp-ui-card">
+                    <span class="card-step">STEP 03</span>
+                    <h4 class="card-title">한계기준 설정</h4>
+                    <p class="card-desc">각 CCP에서 위해를 제어하기 위한 한계기준을 설정합니다</p>
+                </div>
+                
+                <div class="haccp-ui-card">
+                    <span class="card-step">STEP 04</span>
+                    <h4 class="card-title">모니터링·검증·기록</h4>
+                    <p class="card-desc">지속적인 모니터링과 기록 관리로 안전을 유지합니다</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 진행 절차 Section -->
+    <section id="process" class="section process-section">
+        <div class="container">
+            <!-- 상단 헤더 영역 -->
+            <div class="process-header">
+                <span class="process-tag">PROCESS</span>
+                <h2 class="process-main-title">HACCP 인증 취득<br>5단계 프로세스</h2>
+                <p class="process-subtitle">체계적인 프로세스로 최단 기간 내 인증 취득을 지원합니다</p>
+            </div>
+
+            <!-- 하단 가로형 타임라인 플로우 -->
+            <div class="timeline-wrapper">
+                <!-- 단계를 연결하는 수평선 -->
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-container">
+                    <!-- STEP 1 -->
+                    <div class="timeline-item">
+                        <div class="node-circle">1</div>
+                        <div class="node-content">
+                            <h3>초기 진단</h3>
+                            <p>현장 실사 및 GAP 분석</p>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2 -->
+                    <div class="timeline-item">
+                        <div class="node-circle">2</div>
+                        <div class="node-content">
+                            <h3>계획 수립</h3>
+                            <p>HACCP 팀 구성 및 계획서 작성</p>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3 -->
+                    <div class="timeline-item">
+                        <div class="node-circle">3</div>
+                        <div class="node-content">
+                            <h3>시스템 구축</h3>
+                            <p>CCP 설정 및 관리 체계 수립</p>
+                        </div>
+                    </div>
+
+                    <!-- STEP 4 -->
+                    <div class="timeline-item">
+                        <div class="node-circle">4</div>
+                        <div class="node-content">
+                            <h3>교육 훈련</h3>
+                            <p>담당자 교육 및 모의 심사 실시</p>
+                        </div>
+                    </div>
+
+                    <!-- STEP 5 -->
+                    <div class="timeline-item">
+                        <div class="node-circle">5</div>
+                        <div class="node-content">
+                            <h3>인증 취득</h3>
+                            <p>공인 기관 심사 및 인증서 취득</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 상담 문의 Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container contact-container">
+            <span class="contact-tag">CONTACT US</span>
+            <h2 class="contact-main-title">지금 바로 무료 상담을<br>신청하세요</h2>
+            <p class="contact-subtitle">
+                HACCP 인증에 관한 모든 궁금증, 위브컴퍼니 전문 컨설턴트가 친절하게 안내해 드립니다. 첫 상담은 무료입니다.
+            </p>
+            <div class="contact-buttons">
+                <a href="tel:010-0000-0000" class="btn-tel">전화 상담 바로가기</a>
+                <a href="#contact" class="btn-online">온라인 문의하기</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Area -->
+    <footer>
+    <div class="container footer-container">
+        <div class="footer-top-grid">
+            <!-- 좌측 브랜드 에어리어 -->
+            <div class="footer-logo-area">
+                <div class="footer-logo">
+                    <div class="footer-logo-symbol">
+                        <img src="https://weave-950862181297-ap-northeast-2-an.s3.ap-northeast-2.amazonaws.com/weave-logo.jpg" alt="위브컴퍼니 로고" class="footer-logo-img">
+                    </div>
+                    <div class="footer-logo-text">
+                        <h3>위브컴퍼니</h3>
+                        <span class="footer-logo-sub">HACCP CONSULTING</span>
+                    </div>
+                </div>
+                <p class="footer-logo-desc">식품 안전을 향한 신뢰,<br>위브컴퍼니와 함께 시작하세요.</p>
+            </div>
+
+            <!-- 우측 기업 정보 그리드 (블로그 항목 제외) -->
+            <div class="footer-info-grid">
+                <div class="info-meta-item">
+                    <span class="meta-label">대표</span>
+                    <span class="meta-value">이소은</span>
+                </div>
+                <div class="info-meta-item">
+                    <span class="meta-label">사업자등록번호</span>
+                    <span class="meta-value">583-58-00812</span>
+                </div>
+                <div class="info-meta-item">
+                    <span class="meta-label">대표전화</span>
+                    <span class="meta-value tel-link">010-0000-0000</span>
+                </div>
+                <div class="info-meta-item">
+                    <span class="meta-label">E-mail</span>
+                    <span class="meta-value">weavecompany@naver.com</span>
+                </div>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <!-- 하단 카피라이트 및 우측 지정 링크 변환 -->
+        <div class="footer-bottom">
+            <p class="copyright">Copyright 2026. weave company all rights reserved</p>
+            <a href="https://blog.naver.com/weavecompany" target="_blank" class="footer-right-link">
+                네이버 공식 블로그 바로가기 &rarr;
+            </a>
+        </div>
+    </div>
+</footer>
+
+<script src="main.js"></script>
 </body>
 </html>
