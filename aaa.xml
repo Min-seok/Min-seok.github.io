@@ -1,15 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<bookstore>
-    <book category="fiction">
-        <title>홍길동전</title>
-        <author>허균</author>
-        <year>1610</year>
-        <price>12000</price>
-    </book>
-    <book category="programming">
-        <title>XML 입문</title>
-        <author>홍길동</author>
-        <year>2026</year>
-        <price>25000</price>
-    </book>
-</bookstore>
+<urlset xmlns="http://www.sitemap.org/schemas/sitemap/0.9">
+   <url>
+      <loc>https://weavecompany.co.kr</loc>
+      <lastmod>2026-07-09</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>1.0</priority>
+   </url>
+</urlset>
