@@ -1814,8 +1814,16 @@ footer {
 }
 
 @media (max-width: 768px) {
+
+    #hero {
+        padding: 0px 20px 100px 20px;
+    }
+    .scroll-indicator {
+        bottom: 80px;
+    }
     .hero-title { font-size: 38px; }
     .hero-desc { font-size: 15px; }
+
     .header-container { padding: 20px; }
     /*.nav-menu { gap: 16px; }*/
     .nav-item { font-size: 13px; }
