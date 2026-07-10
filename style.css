@@ -31,143 +31,6 @@ html, body {
     scroll-behavior: smooth;
 }
 
-/* =============================================================
-   화이트 모드 (라이트 테마) 토글 기능 및 컬러셋 정의
-============================================================= */
-
-/* [기본 토글 버튼 스타일] 브랜드 민트 포인트와 어우러지는 모던 캡슐 디자인 */
-.theme-toggle-wrapper {
-    display: inline-block;
-    margin-left: 15px;
-    vertical-align: middle;
-}
-
-.theme-btn {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    padding: 8px 14px;
-    background-color: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(0, 236, 207, 0.3);
-    border-radius: 30px;
-    color: #ffffff;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.theme-btn:hover {
-    background-color: rgba(0, 236, 207, 0.1);
-    border-color: #00eccf;
-    transform: translateY(-1px);
-}
-
-/* -------------------------------------------------------------
-   ★ 핵심: body에 .light-mode 클래스가 붙었을 때 작동하는 화이트 모드 스펙
-------------------------------------------------------------- */
-body.light-mode {
-    background-color: #f8fafc !important; 
-    color: #0f172a !important;
-}
-
-/* -------------------------------------------------------------
-   1. [image_075dcb.png 반영] 헤더 네비게이션 가독성 확보
-------------------------------------------------------------- */
-body.light-mode header,
-body.light-mode .header,
-body.light-mode .main-navigation,
-body.light-mode .nav-container {
-    background-color: rgba(255, 255, 255, 0.95) !important;
-    border-bottom: 1px solid #e2e8f0 !important;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05) !important;
-}
-
-/* 상단 로고 텍스트 및 메뉴 링크들을 짙은 회색으로 강제 전환 */
-body.light-mode header a,
-body.light-mode header .logo,
-body.light-mode header .nav-link,
-body.light-mode header .menu-item {
-    color: #1e293b !important;
-}
-
-/* -------------------------------------------------------------
-   2. [image_075d8b.png 반영] 회사소개 상단 및 디테일 요소 보정
-------------------------------------------------------------- */
-body.light-mode .about-section {
-    background-color: #f8fafc !important;
-}
-
-/* "회사소개" 거대 배경 텍스트 잔상이 흰색으로 묻히는 현상 방지 */
-body.light-mode .company-info-bg,
-body.light-mode .about-header .bg-text,
-body.light-mode .section-title::before,
-body.light-mode .section-title::after {
-    color: rgba(15, 23, 42, 0.06) !important; /* 투명도 6%의 슬레이트 블랙으로 변경하여 은은하게 노출 */
-}
-
-/* CEO Message 라벨 타이틀이 안 보이던 문제 해결 */
-body.light-mode .ceo-badge,
-body.light-mode .ceo-message-area .ceo-title,
-body.light-mode .about-section .ceo-message-area h4 {
-    color: #475569 !important;
-}
-
-/* 하단 대표이사명 서명 영역 */
-body.light-mode .ceo-signature {
-    border-top: 1px solid #cbd5e1 !important;
-}
-body.light-mode .ceo-signature .company-name { color: #0f172a !important; }
-body.light-mode .ceo-signature .ceo-name { color: #475569 !important; }
-
-/* -------------------------------------------------------------
-   3. [image_075d56.png / image_075d66.png 반영] STEP 및 컨텐츠 본문 증발 현상 해결
-------------------------------------------------------------- */
-/* 각 섹션의 메인 대제목들이 흐릿하게 풀리지 않도록 전면 단속 */
-body.light-mode h1, 
-body.light-mode h2, 
-body.light-mode h3, 
-body.light-mode h4,
-body.light-mode .section-title,
-body.light-mode .haccp-section h2 {
-    color: #0f172a !important;
-}
-
-/* STEP 01 ~ 04 카드, HACCP이란? 내부 콘텐츠 가독성 바인딩 */
-body.light-mode .step-card,
-body.light-mode .step-box,
-body.light-mode .process-item,
-body.light-mode .haccp-info-box {
-    background-color: #ffffff !important;
-    border: 1px solid #e2e8f0 !important;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04) !important;
-}
-
-/* 흰색 배경으로 바뀐 카드 내부의 타이틀과 설명글들을 전부 어둡게 번역 */
-body.light-mode .step-card h3,
-body.light-mode .step-card h4,
-body.light-mode .step-box .title,
-body.light-mode .process-item .step-title {
-    color: #0f172a !important;
-}
-
-body.light-mode .step-card p,
-body.light-mode .step-box p,
-body.light-mode .process-item p,
-body.light-mode .haccp-info-box p,
-body.light-mode .section-desc {
-    color: #334155 !important; /* 흐릿하지 않고 눈이 편안한 본문용 흑철색 */
-}
-
-/* -------------------------------------------------------------
-   4. 기타 하단 요소 인프라 보강
-------------------------------------------------------------- */
-/* 푸터(Footer) 영역은 다크 모드의 아이덴티티를 유지하거나, 원하실 경우 같이 밝아지도록 설정 */
-body.light-mode footer {
-    background-color: #041017 !important; /* 푸터의 묵직함은 유지 (글씨 보존) */
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-}
-
 /* -------------------------------------------------------------
    Header 스타일 (image_f764e9.jpg 매칭)
 ------------------------------------------------------------- */
@@ -176,7 +39,7 @@ header {
     top: 0;
     left: 0;
     width: 100%;
-    height: 80px; /* 기존 프로젝트 헤더 높이에 맞게 조절 가능 */
+    height: 70px; /* 기존 프로젝트 헤더 높이에 맞게 조절 가능 */
     background-color: transparent; /* 혹은 원래 지정한 배경색 */
     z-index: 1000;
 
@@ -1723,7 +1586,7 @@ header.scrolled .logo-text {
     gap: 16px;
 }
 
-.btn-tel, .btn-online {
+.btn-tel {
     display: inline-block;
     padding: 15px 38px;
     font-size: 15px;
@@ -1731,9 +1594,6 @@ header.scrolled .logo-text {
     border-radius: 30px;
     text-decoration: none;
     transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-}
-
-.btn-tel {
     background: #00ccb4;
     color: var(--white);
     /* 이미지 특유의 은은하게 차오르는 민트빛 네온 글로우 효과 */
@@ -1746,16 +1606,25 @@ header.scrolled .logo-text {
     box-shadow: 0 10px 30px rgba(0, 204, 180, 0.6);
 }
 
-.btn-online {
-    background: transparent;
-    color: rgba(255, 255, 255, 0.7);
-    border: 1px solid rgba(255, 255, 255, 0.25);
+.kakao-consult-btn {
+    display: inline-block;
+    padding: 15px 38px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    background-color: #FEE500 !important; /* 카카오 공식 옐로우 고유 컬러 */
+    color: #191919 !important; /* 시인성이 높은 다크 차콜 글자색 */
+    color: var(--white);
+    /* 이미지 특유의 은은하게 차오르는 민트빛 네온 글로우 효과 */
+    box-shadow: 0 6px 20px rgba(254, 229, 0, 0.4);
 }
 
-.btn-online:hover {
-    border-color: rgba(255, 255, 255, 0.6);
-    color: var(--white);
-    background: rgba(255, 255, 255, 0.04);
+.kakao-consult-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(254, 229, 0, 0.4);
+    filter: brightness(0.95); /* 마우스를 올리면 살짝 차분해지는 효과 */
 }
 
 /* -------------------------------------------------------------
@@ -1935,17 +1804,188 @@ footer {
     }
 }
 
+/* =============================================================
+   [모바일 UI 구현] 삼선 버튼 클릭 시 네비게이션 드롭다운 메뉴
+============================================================= */
+
+/* PC 화면에서는 삼선 토글 버튼 숨김 */
+.menu-toggle-btn {
+    display: none;
+}
+
 @media (max-width: 768px) {
     .hero-title { font-size: 38px; }
     .hero-desc { font-size: 15px; }
     .header-container { padding: 20px; }
-    .nav-menu { gap: 16px; }
+    /*.nav-menu { gap: 16px; }*/
     .nav-item { font-size: 13px; }
     .nav-item.cta-btn { padding: 7px 14px; }
     .stats-container { grid-template-columns: 1fr; gap: 20px; }
     .stat-item:not(:last-child) { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; }
     .footer-bottom { flex-direction: column; align-items: flex-start; }
-    .header-container { flex-direction: column; gap: 15px; }
+    /*.header-container { flex-direction: column; gap: 15px; }*/
+
+    /* 1. 헤더 기본 구조 고정 (보내주신 이미지 스타일 유지) */
+    .header {
+        position: relative !important;
+        background-color: #041017 !important; /* 이미지의 딥 네이비 배경 적용 */
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+        width: 100% !important;
+        z-index: 9999;
+    }
+
+    .header-container {
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        padding: 16px 20px !important;
+        height: 70px !important;
+        box-sizing: border-box;
+    }
+
+    .logo-text {
+        color: #ffffff !important;
+        font-weight: 700 !important;
+    }
+
+    /* 2. 삼선(햄버거) 버튼 스타일 및 기본 회색선 적용 */
+    .menu-toggle-btn {
+        display: flex !important;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 26px;
+        height: 18px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        z-index: 10001;
+    }
+
+    .menu-toggle-btn span {
+        display: block;
+        width: 100%;
+        height: 2px;
+        background-color: #64748b !important; /* 이미지와 동일한 차분한 회색조 삼선 */
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* 3. 버튼 클릭 시 나타날 모바일 메뉴 컨테이너 (위에서 아래로 내려오는 드롭다운) */
+    .nav-menu {
+        position: absolute !important;
+        top: 70px; /* 헤더 바로 아래 붙어서 출력 */
+        left: 0;
+        width: 100% !important;
+        background-color: #0b2d39 !important; /* 한 단계 더 밝은 딥그린/네이비 톤으로 구분감 제공 */
+        border-bottom: 2px solid #00eccf !important; /* 포인트 컬러인 민트색 하단선 */
+        
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important; /* 메뉴 링크들이 가로로 꽉 차도록 설정 */
+        justify-content: flex-start !important;
+        padding: 10px 0 !important;
+        gap: 0 !important;
+        
+        /* 초기에 숨겨두기 (높이를 0으로 만들고 투명화) */
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease, opacity 0.3s ease;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    }
+
+    /* 활성화(active) 되었을 때 부드럽게 펼쳐지는 효과 */
+    .nav-menu.active {
+        max-height: 400px; /* 메뉴가 모두 펼쳐질 수 있는 넉넉한 높이 */
+        opacity: 1;
+    }
+
+    /* 4. 모바일 메뉴 내부 기존 네비게이션 아이템 디자인 구체화 */
+    .nav-menu .nav-item {
+        font-size: 15px !important;
+        color: #e2e8f0 !important;
+        font-weight: 600 !important;
+        padding: 15px 24px !important;
+        text-align: left !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+        /*width: 100% !important;*/
+        box-sizing: border-box;
+        white-space: nowrap !important;
+        display: block !important;
+    }
+
+    /* 메뉴 항목 터치 및 호버 시 가독성 피드백 */
+    .nav-menu .nav-item:hover,
+    .nav-menu .nav-item:active {
+        background-color: rgba(0, 236, 207, 0.08) !important;
+        color: #00eccf !important; /* 위브 민트색으로 하이라이트 */
+    }
+
+    /* 모바일 상담문의 버튼 정렬 커스텀 */
+    .nav-menu .cta-btn {
+        margin: 15px 20px !important;
+        padding: 12px 0 !important;
+        display: block !important;
+        text-align: center !important;
+        background: linear-gradient(135deg, #00b4a6 0%, #00eccf 100%) !important;
+        color: #041017 !important;
+        font-weight: 700;
+        border-radius: 8px !important;
+    }
+
+    /* 5. 활성화 시 삼선 버튼이 'X'로 교차 변형되는 애니메이션 */
+    .menu-toggle-btn.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+        background-color: #00eccf !important; /* X로 바뀔 때 민트색으로 포인트 */
+    }
+    .menu-toggle-btn.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .menu-toggle-btn.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+        background-color: #00eccf !important;
+    }
+
+    /* 1. 버튼을 감싸는 컨테이너 여백을 위의 상단 글씨 라인 정렬과 일치시킴 */
+    .contact-section .contact-buttons { /* 실제 사용 중인 버튼 부모 클래스명에 맞춰 적용 */
+        display: flex !important;
+        flex-direction: column !important; /* 가로 배열에서 세로 1열 배열로 변경하여 글자 꺾임 원천 차단 */
+        gap: 12px !important; /* 버튼과 버튼 사이의 정돈된 간격 */
+        
+        /* 중요: 양쪽 여백을 상단 글씨 영역 패딩(보통 20px~24px)과 완벽 동기화 */
+        padding: 0 24px !important; 
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    /* 2. 각 버튼의 모바일 무드 스케일 다운 및 글자 정렬 */
+    .contact-buttons a {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        
+        width: 100% !important; /* 부모 정렬선에 맞춰 가로폭 100% 확장 */
+        height: 52px !important; /* 터치하기 가장 좋은 모바일 표준 높이 고정 */
+        padding: 0 !important; /* 내부 패딩을 초기화하여 글씨가 찌그러지지 않도록 방지 */
+        
+        font-size: 15px !important;
+        font-weight: 600 !important;
+        letter-spacing: -0.3px !important;
+        border-radius: 12px !important; /* 모바일 풀 버튼에선 캡슐형보다 약간 각진 라운드가 훨씬 심플하고 보기 좋습니다 */
+        
+        /* 줄바꿈을 절대 금지하여 한눈에 텍스트가 들어오도록 유도 */
+        white-space: nowrap !important; 
+    }
+
+    /* 3. 모바일 환경에 최적화된 그림자(Glow) 및 투박함 덜어내기 */
+    .contact-buttons a {
+        box-shadow: 0 4px 12px rgba(0, 236, 207, 0.15) !important;
+    }
+    
+    .kakao-consult-btn {
+        box-shadow: 0 4px 12px rgba(254, 229, 0, 0.15) !important;
+    }
 }
 
 @media (max-width: 576px) {
