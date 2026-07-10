@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+    <book category="fiction">
+        <title>홍길동전</title>
+        <author>허균</author>
+        <year>1610</year>
+        <price>12000</price>
+    </book>
+    <book category="programming">
+        <title>XML 입문</title>
+        <author>홍길동</author>
+        <year>2026</year>
+        <price>25000</price>
+    </book>
+</bookstore>
