@@ -1797,13 +1797,6 @@ footer {
     100% { opacity: 0; top: 14px; }
 }
 
-/* Responsive Breakdown Design */
-@media (max-width: 992px) {
-    .service-grid, .haccp-principles, .process-timeline {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
 /* =============================================================
    [모바일 UI 구현] 삼선 버튼 클릭 시 네비게이션 드롭다운 메뉴
 ============================================================= */
@@ -1811,6 +1804,12 @@ footer {
 /* PC 화면에서는 삼선 토글 버튼 숨김 */
 .menu-toggle-btn {
     display: none;
+}
+
+@media (max-width: 576px) {
+    .service-grid, .haccp-principles, .process-timeline {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 768px) {
@@ -1996,8 +1995,16 @@ footer {
     }
 }
 
-@media (max-width: 576px) {
+/* Responsive Breakdown Design */
+@media (max-width: 992px) {
     .service-grid, .haccp-principles, .process-timeline {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #hero {
+        padding: 0px 20px 100px 20px;
+    }
+    .scroll-indicator {
+        bottom: 80px;
     }
 }
