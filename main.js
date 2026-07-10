@@ -43,6 +43,34 @@ document.addEventListener("DOMContentLoaded", () => {
     if (strategyTab) {
         observer.observe(strategyTab);
     }
+
+
+    const menuToggle = document.querySelector('.menu-toggle-btn');
+    const navMenu = document.querySelector('.nav-menu');
+    const navLinks = document.querySelectorAll('.nav-item, .cta-btn');
+
+    // 삼선 버튼 클릭 시 active 클래스 토글 (메뉴 열기/닫기)
+    menuToggle.addEventListener('click', function(e) {
+        e.stopPropagation();
+        menuToggle.classList.toggle('active');
+        navMenu.classList.toggle('active');
+    });
+
+    // 기존 네비게이션 메뉴(회사소개, 서비스 등) 선택 시 자동으로 드롭다운 창을 닫아주며 해당 위치로 스크롤 이동
+    navLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            menuToggle.classList.remove('active');
+            navMenu.classList.remove('active');
+        });
+    });
+
+    // 메뉴 바깥 화면을 터치해도 자연스럽게 닫히도록 UX 보완
+    document.addEventListener('click', function(e) {
+        if (!navMenu.contains(e.target) && !menuToggle.contains(e.target)) {
+            menuToggle.classList.remove('active');
+            navMenu.classList.remove('active');
+        }
+    });
 });
 
 window.addEventListener('scroll', function() {
@@ -53,35 +81,3 @@ window.addEventListener('scroll', function() {
         header.classList.remove('scrolled');
     }
 });
-
-
-//색상테마변경
-const toggleBtn = document.getElementById('theme-toggle-btn');
-    const themeIcon = toggleBtn.querySelector('.theme-icon');
-    const themeText = toggleBtn.querySelector('.theme-text');
-    
-    // 사용자가 이전에 선택한 테마가 있다면 기억해서 적용 (기본값은 다크 모드)
-    const currentTheme = localStorage.getItem('weave-theme') || 'dark';
-    if (currentTheme === 'light') {
-        document.body.classList.add('light-mode');
-        themeIcon.textContent = '🌙';
-        themeText.textContent = '다크 모드';
-    }
-
-    // 버튼 클릭 시 테마 토글 및 텍스트/아이콘 실시간 변경
-    toggleBtn.addEventListener('click', () => {
-        document.body.classList.toggle('light-mode');
-        
-        let theme = 'dark';
-        if (document.body.classList.contains('light-mode')) {
-            theme = 'light';
-            themeIcon.textContent = '🌙';
-            themeText.textContent = '다크 모드';
-        } else {
-            themeIcon.textContent = '☀️';
-            themeText.textContent = '화이트 모드';
-        }
-        
-        // 브라우저 저장소에 테마 세팅 기록 (새로고침해도 유지됨)
-        localStorage.setItem('weave-theme', theme);
-    });
