@@ -1493,50 +1493,6 @@ header.scrolled .logo-text {
 }
 
 /* -------------------------------------------------------------
-   태블릿 및 모바일 반응형 최적화 (세로형 자동 전환)
-------------------------------------------------------------- */
-@media (max-width: 900px) {
-    .timeline-line {
-        display: none; /* 가로선 제거 */
-    }
-    
-    .timeline-container {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 40px;
-        padding-left: 30px;
-    }
-    
-    .timeline-item {
-        flex-direction: row;
-        text-align: left;
-        gap: 25px;
-        align-items: center;
-    }
-    
-    .node-circle {
-        margin-bottom: 0;
-        width: 50px;
-        height: 50px;
-        font-size: 16px;
-        flex-shrink: 0;
-    }
-    
-    .node-content h3 {
-        margin-bottom: 4px;
-    }
-}
-
-@media (max-width: 640px) {
-    .process-main-title {
-        font-size: 32px;
-    }
-    .process-header {
-        margin-bottom: 50px;
-    }
-}
-
-/* -------------------------------------------------------------
    상담문의 섹션 스타일
 ------------------------------------------------------------- */
 .contact-section {
@@ -1750,29 +1706,6 @@ footer {
     text-decoration: underline;
 }
 
-/* -------------------------------------------------------------
-   반응형 브레이크 포인트 모바일 가변 처리
-------------------------------------------------------------- */
-@media (max-width: 900px) {
-    .footer-top-grid {
-        flex-direction: column;
-        gap: 40px;
-    }
-    .footer-info-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-        width: 100%;
-    }
-    .footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-    }
-    .contact-main-title {
-        font-size: 32px;
-    }
-}
-
 /* Keyframes Animations */
 @keyframes fadeInUp {
     from {
@@ -1812,10 +1745,19 @@ footer {
     }
 }
 
+@media (max-width: 640px) {
+    .process-main-title {
+        font-size: 32px;
+    }
+    .process-header {
+        margin-bottom: 50px;
+    }
+}
+
 @media (max-width: 768px) {
 
     #hero {
-        padding: 0px 20px 100px 20px;
+        padding: 0px 20px 200px 20px;
     }
     .scroll-indicator {
         bottom: 80px;
@@ -1995,16 +1937,62 @@ footer {
     }
 }
 
+/* -------------------------------------------------------------
+   반응형 브레이크 포인트 모바일 가변 처리
+------------------------------------------------------------- */
+@media (max-width: 900px) {
+    .footer-top-grid {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .footer-info-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 100%;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    .contact-main-title {
+        font-size: 32px;
+    }
+
+    .timeline-line {
+        display: none; /* 가로선 제거 */
+    }
+    
+    .timeline-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 40px;
+        padding-left: 30px;
+    }
+    
+    .timeline-item {
+        flex-direction: row;
+        text-align: left;
+        gap: 25px;
+        align-items: center;
+    }
+    
+    .node-circle {
+        margin-bottom: 0;
+        width: 50px;
+        height: 50px;
+        font-size: 16px;
+        flex-shrink: 0;
+    }
+    
+    .node-content h3 {
+        margin-bottom: 4px;
+    }
+}
+
 /* Responsive Breakdown Design */
 @media (max-width: 992px) {
     .service-grid, .haccp-principles, .process-timeline {
         grid-template-columns: repeat(2, 1fr);
-    }
-
-    #hero {
-        padding: 0px 20px 100px 20px;
-    }
-    .scroll-indicator {
-        bottom: 80px;
     }
 }
