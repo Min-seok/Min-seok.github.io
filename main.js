@@ -20,7 +20,7 @@ function openServiceTab(evt, tabId) {
     evt.currentTarget.classList.add("active");
     
     // 2번, 3번 탭을 "클릭했을 때만" 즉시 동적 애니메이션 클래스 부여
-    if(tabId === 'tab-marketing' || tabId === 'tab-growth') {
+    if(tabId === 'tab-strategy' || tabId === 'tab-marketing' || tabId === 'tab-growth') {
         setTimeout(() => {
             activeTab.classList.add("trigger-anim");
         }, 50);
@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
         entries.forEach(entry => {
             // 스크롤을 내리다가 1번 탭이 화면에 30% 이상 노출되면 발동
             if (entry.isIntersecting) {
-                strategyTab.classList.add("trigger-scroll-anim");
+                strategyTab.classList.add("trigger-anim");
                 observer.unobserve(entry.target); // 한 번만 실행되도록 관찰 해제
             }
         });
@@ -42,6 +42,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (strategyTab) {
         observer.observe(strategyTab);
+    }
+
+    // 문제 정의 섹션의 도넛 차트: 스크롤로 30% 노출되면 1회 재생
+    const problemStatRow = document.querySelector(".problem-stat-row");
+
+    const statObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                problemStatRow.classList.add("trigger-stat-anim");
+                statObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.3 });
+
+    if (problemStatRow) {
+        statObserver.observe(problemStatRow);
     }
 
 
@@ -70,6 +86,25 @@ document.addEventListener("DOMContentLoaded", () => {
             menuToggle.classList.remove('active');
             navMenu.classList.remove('active');
         }
+    });
+
+    const scrollElements = document.querySelectorAll(".scroll-anim");
+
+    const scrollObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                // 화면의 15% 이상 노출되었을 때 서서히 가동
+                entry.target.classList.add("visible");
+                scrollObserver.unobserve(entry.target); // 최초 1회 발동 후 관찰 해제
+            }
+        });
+    }, {
+        threshold: 0.15, // 모바일 환경에서도 누수가 없도록 최적 반응 지점 트리거
+        rootMargin: "0px 0px -40px 0px" // 뷰포트 하단보다 살짝 먼저 인식하도록 보정
+    });
+
+    scrollElements.forEach((el) => {
+        scrollObserver.observe(el);
     });
 });
 
