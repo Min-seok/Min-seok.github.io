@@ -1961,6 +1961,14 @@ footer {
     text-decoration: underline;
 }
 
+.w-break {
+    display: block;
+}
+
+.m-break {
+    display: inline;
+}
+
 /* Keyframes Animations */
 @keyframes fadeInUp {
     from {
@@ -2136,6 +2144,14 @@ footer {
 }
 
 @media (max-width: 768px) {
+
+    .w-break {
+        display: inline;
+    }
+
+    .m-break {
+        display: block;
+    }
 
     #hero {
         padding: 0px 20px 150px 20px;
