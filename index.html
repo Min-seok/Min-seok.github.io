@@ -30,16 +30,14 @@
     <!-- 모바일 환경(iOS/Android) 홈 화면 추가용 파비콘 (선택사항) -->
     <link rel="apple-touch-icon" href="https://weave-950862181297-ap-northeast-2-an.s3.ap-northeast-2.amazonaws.com/weave-logo.jpg">
 
-    <link rel="stylesheet" href="style.css?v=1.1">
+    <link rel="stylesheet" href="style.css?v=1.2">
 </head>
 <body>
 
     <header class="header">
         <div class="header-container">
             <div class="logo-area">
-                <!-- 미니멀한 심볼 아이콘 -->
                 <a href="./index.html" class="logo-link">
-                    <!-- 요청하신 위브컴퍼니 공식 로고 이미지 적용 -->
                     <img src="https://weave-950862181297-ap-northeast-2-an.s3.ap-northeast-2.amazonaws.com/weave-logo.jpg" alt="위브컴퍼니 로고" class="logo-img">
                     <span class="logo-text">위브컴퍼니</span>
                 </a>
@@ -722,7 +720,8 @@
     </section>
 
     <!-- Footer Area -->
-    <footer>
+    <!-- FOOTER:START (직접 수정 금지 — footer.html을 고친 뒤 `node scripts/sync-footer.js` 실행) -->
+<footer>
     <div class="container footer-container">
         <div class="footer-top-grid">
             <!-- 좌측 브랜드 에어리어 -->
@@ -741,6 +740,7 @@
 
             <!-- 우측 기업 정보 그리드 (블로그 항목 제외) -->
             <div class="footer-info-grid">
+                <a href="privacy.html" class="privacy-link-btn">개인정보처리방침</a>
                 <div class="info-meta-item">
                     <span class="meta-label">대표</span>
                     <span class="meta-value">이소운</span>
@@ -771,6 +771,7 @@
         </div>
     </div>
 </footer>
+    <!-- FOOTER:END -->
 
 <script type="application/ld+json">
 {
